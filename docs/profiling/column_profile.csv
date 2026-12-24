@@ -1,0 +1,438 @@
+file,column,dtype,missing_pct,unique_values
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Baseline Period: FY 2019 National Average Readmission Rate,float64,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Performance Period: FY 2022 National Average Readmission Rate,float64,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,FY 2024 Achievement Threshold,float64,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,FY 2024 Benchmark,float64,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Range of Performance Scores,object,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Total Number of SNFs Receiving Value-Based Incentive Payments,int64,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Range of Incentive Payment Multipliers,object,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Range of Value-Based Incentive Payments ($),object,0.0,1
+FY_2024_SNF_VBP_Aggregate_Performance.csv,Total Amount of Value-Based Incentive Payments ($),object,0.0,1
+FY_2024_SNF_VBP_Facility_Performance.csv,SNF VBP Program Ranking,int64,0.0,4337
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- SNF VBP Program Ranking,float64,100.0,0
+FY_2024_SNF_VBP_Facility_Performance.csv,CMS Certification Number (CCN),object,0.0,10858
+FY_2024_SNF_VBP_Facility_Performance.csv,Provider Name,object,0.0,10747
+FY_2024_SNF_VBP_Facility_Performance.csv,Provider Address,object,0.0,10841
+FY_2024_SNF_VBP_Facility_Performance.csv,City/Town,object,0.0,3978
+FY_2024_SNF_VBP_Facility_Performance.csv,State,object,0.0,51
+FY_2024_SNF_VBP_Facility_Performance.csv,ZIP Code,int64,0.0,6866
+FY_2024_SNF_VBP_Facility_Performance.csv,Baseline Period: FY 2019 Risk-Standardized Readmission Rate,object,0.0,5473
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Baseline Period: FY 2019 Risk-Standardized Readmission Rate,object,95.24,1
+FY_2024_SNF_VBP_Facility_Performance.csv,Performance Period: FY 2022 Risk-Standardized Readmission Rate,float64,0.0,5986
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Performance Period: FY 2022 Risk-Standardized Readmission Rate,float64,100.0,0
+FY_2024_SNF_VBP_Facility_Performance.csv,Achievement Score,float64,0.0,2984
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Achievement Score,float64,100.0,0
+FY_2024_SNF_VBP_Facility_Performance.csv,Improvement Score,object,0.0,3774
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Improvement Score,object,95.24,1
+FY_2024_SNF_VBP_Facility_Performance.csv,Performance Score,float64,0.0,4337
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Performance Score,float64,100.0,0
+FY_2024_SNF_VBP_Facility_Performance.csv,Incentive Payment Multiplier,float64,0.0,4337
+FY_2024_SNF_VBP_Facility_Performance.csv,Footnote -- Incentive Payment Multiplier,float64,100.0,0
+NH_CitationDescriptions_Oct2024.csv,Deficiency Prefix,object,0.0,3
+NH_CitationDescriptions_Oct2024.csv,Deficiency Tag Number,int64,0.0,549
+NH_CitationDescriptions_Oct2024.csv,Deficiency Prefix and Number,object,0.0,641
+NH_CitationDescriptions_Oct2024.csv,Deficiency Description,object,0.0,589
+NH_CitationDescriptions_Oct2024.csv,Deficiency Category,object,0.0,28
+NH_CovidVaxAverages_20241027.csv,State,object,0.0,54
+NH_CovidVaxAverages_20241027.csv,Percent of residents who are up-to-date on their vaccines,float64,0.0,45
+NH_CovidVaxAverages_20241027.csv,Percent of staff who are up-to-date on their vaccines,float64,0.0,40
+NH_CovidVaxAverages_20241027.csv,Date vaccination data last updated,object,0.0,1
+NH_CovidVaxProvider_20241027.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_CovidVaxProvider_20241027.csv,State,object,0.0,53
+NH_CovidVaxProvider_20241027.csv,Percent of residents who are up-to-date on their vaccines,object,0.0,938
+NH_CovidVaxProvider_20241027.csv,Percent of staff who are up-to-date on their vaccines,object,0.0,688
+NH_CovidVaxProvider_20241027.csv,Date vaccination data last updated,object,0.0,1
+NH_DataCollectionIntervals_Oct2024.csv,Measure Code,object,0.0,45
+NH_DataCollectionIntervals_Oct2024.csv,Measure Description,object,0.0,45
+NH_DataCollectionIntervals_Oct2024.csv,Data Collection Period From Date,object,0.0,8
+NH_DataCollectionIntervals_Oct2024.csv,Data Collection Period Through Date,object,0.0,6
+NH_DataCollectionIntervals_Oct2024.csv,Measure Date Range,float64,100.0,0
+NH_DataCollectionIntervals_Oct2024.csv,Processing Date,int64,0.0,1
+NH_FireSafetyCitations_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14019
+NH_FireSafetyCitations_Oct2024.csv,Provider Name,object,0.0,13839
+NH_FireSafetyCitations_Oct2024.csv,Provider Address,object,0.0,13992
+NH_FireSafetyCitations_Oct2024.csv,City/Town,object,0.0,4986
+NH_FireSafetyCitations_Oct2024.csv,State,object,0.0,53
+NH_FireSafetyCitations_Oct2024.csv,ZIP Code,int64,0.0,8655
+NH_FireSafetyCitations_Oct2024.csv,Survey Date,object,0.0,1987
+NH_FireSafetyCitations_Oct2024.csv,Survey Type,object,0.0,1
+NH_FireSafetyCitations_Oct2024.csv,Deficiency Prefix,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Deficiency Category,object,0.0,15
+NH_FireSafetyCitations_Oct2024.csv,Deficiency Tag Number,int64,0.0,162
+NH_FireSafetyCitations_Oct2024.csv,Tag Version,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Deficiency Description,object,0.0,163
+NH_FireSafetyCitations_Oct2024.csv,Scope Severity Code,object,0.0,10
+NH_FireSafetyCitations_Oct2024.csv,Deficiency Corrected,object,0.0,6
+NH_FireSafetyCitations_Oct2024.csv,Correction Date,object,0.53,2578
+NH_FireSafetyCitations_Oct2024.csv,Inspection Cycle,int64,0.0,3
+NH_FireSafetyCitations_Oct2024.csv,Standard Deficiency,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Complaint Deficiency,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Infection Control Inspection Deficiency,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Citation under IDR,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Citation under IIDR,object,0.0,2
+NH_FireSafetyCitations_Oct2024.csv,Location,object,0.0,14009
+NH_FireSafetyCitations_Oct2024.csv,Processing Date,object,0.0,1
+NH_HealthCitations_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14719
+NH_HealthCitations_Oct2024.csv,Provider Name,object,0.0,14528
+NH_HealthCitations_Oct2024.csv,Provider Address,object,0.0,14692
+NH_HealthCitations_Oct2024.csv,City/Town,object,0.0,5118
+NH_HealthCitations_Oct2024.csv,State,object,0.0,53
+NH_HealthCitations_Oct2024.csv,ZIP Code,int64,0.0,8927
+NH_HealthCitations_Oct2024.csv,Survey Date,object,0.0,2150
+NH_HealthCitations_Oct2024.csv,Survey Type,object,0.0,1
+NH_HealthCitations_Oct2024.csv,Deficiency Prefix,object,0.0,1
+NH_HealthCitations_Oct2024.csv,Deficiency Category,object,0.0,10
+NH_HealthCitations_Oct2024.csv,Deficiency Tag Number,int64,0.0,342
+NH_HealthCitations_Oct2024.csv,Deficiency Description,object,0.0,314
+NH_HealthCitations_Oct2024.csv,Scope Severity Code,object,0.0,11
+NH_HealthCitations_Oct2024.csv,Deficiency Corrected,object,0.0,5
+NH_HealthCitations_Oct2024.csv,Correction Date,object,0.34,2603
+NH_HealthCitations_Oct2024.csv,Inspection Cycle,int64,0.0,3
+NH_HealthCitations_Oct2024.csv,Standard Deficiency,object,0.0,2
+NH_HealthCitations_Oct2024.csv,Complaint Deficiency,object,0.0,2
+NH_HealthCitations_Oct2024.csv,Infection Control Inspection Deficiency,object,0.0,2
+NH_HealthCitations_Oct2024.csv,Citation under IDR,object,0.0,2
+NH_HealthCitations_Oct2024.csv,Citation under IIDR,object,0.0,2
+NH_HealthCitations_Oct2024.csv,Location,object,0.0,14708
+NH_HealthCitations_Oct2024.csv,Processing Date,object,0.0,1
+NH_HlthInspecCutpointsState_Oct2024.csv,State,object,0.0,53
+NH_HlthInspecCutpointsState_Oct2024.csv,5 Stars,object,0.0,34
+NH_HlthInspecCutpointsState_Oct2024.csv,4 Stars,object,0.0,53
+NH_HlthInspecCutpointsState_Oct2024.csv,3 Stars,object,0.0,52
+NH_HlthInspecCutpointsState_Oct2024.csv,2 Stars,object,0.0,53
+NH_HlthInspecCutpointsState_Oct2024.csv,1 Star,object,0.0,52
+NH_Ownership_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_Ownership_Oct2024.csv,Provider Name,object,0.0,14622
+NH_Ownership_Oct2024.csv,Provider Address,object,0.0,14786
+NH_Ownership_Oct2024.csv,City/Town,object,0.0,5140
+NH_Ownership_Oct2024.csv,State,object,0.0,53
+NH_Ownership_Oct2024.csv,ZIP Code,int64,0.0,8971
+NH_Ownership_Oct2024.csv,Role played by Owner or Manager in Facility,object,0.0,10
+NH_Ownership_Oct2024.csv,Owner Type,object,0.37,2
+NH_Ownership_Oct2024.csv,Owner Name,object,0.37,43223
+NH_Ownership_Oct2024.csv,Ownership Percentage,object,0.37,98
+NH_Ownership_Oct2024.csv,Association Date,object,0.37,7981
+NH_Ownership_Oct2024.csv,Location,object,0.0,14803
+NH_Ownership_Oct2024.csv,Processing Date,object,0.0,1
+NH_Penalties_Oct2024.csv,CMS Certification Number (CCN),object,0.0,9255
+NH_Penalties_Oct2024.csv,Provider Name,object,0.0,9174
+NH_Penalties_Oct2024.csv,Provider Address,object,0.0,9248
+NH_Penalties_Oct2024.csv,City/Town,object,0.0,3842
+NH_Penalties_Oct2024.csv,State,object,0.0,53
+NH_Penalties_Oct2024.csv,ZIP Code,int64,0.0,6395
+NH_Penalties_Oct2024.csv,Penalty Date,object,0.0,925
+NH_Penalties_Oct2024.csv,Penalty Type,object,0.0,2
+NH_Penalties_Oct2024.csv,Fine Amount,float64,11.11,7362
+NH_Penalties_Oct2024.csv,Payment Denial Start Date,object,88.89,827
+NH_Penalties_Oct2024.csv,Payment Denial Length in Days,float64,88.89,157
+NH_Penalties_Oct2024.csv,Location,object,0.0,9252
+NH_Penalties_Oct2024.csv,Processing Date,object,0.0,1
+NH_ProviderInfo_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_ProviderInfo_Oct2024.csv,Provider Name,object,0.0,14622
+NH_ProviderInfo_Oct2024.csv,Provider Address,object,0.0,14786
+NH_ProviderInfo_Oct2024.csv,City/Town,object,0.0,5140
+NH_ProviderInfo_Oct2024.csv,State,object,0.0,53
+NH_ProviderInfo_Oct2024.csv,ZIP Code,int64,0.0,8971
+NH_ProviderInfo_Oct2024.csv,Telephone Number,int64,0.0,14754
+NH_ProviderInfo_Oct2024.csv,Provider SSA County Code,int64,0.0,295
+NH_ProviderInfo_Oct2024.csv,County/Parish,object,0.0,1687
+NH_ProviderInfo_Oct2024.csv,Ownership Type,object,0.0,13
+NH_ProviderInfo_Oct2024.csv,Number of Certified Beds,int64,0.0,389
+NH_ProviderInfo_Oct2024.csv,Average Number of Residents per Day,float64,0.32,2122
+NH_ProviderInfo_Oct2024.csv,Average Number of Residents per Day Footnote,float64,99.68,1
+NH_ProviderInfo_Oct2024.csv,Provider Type,object,0.0,3
+NH_ProviderInfo_Oct2024.csv,Provider Resides in Hospital,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,Legal Business Name,object,0.0,12021
+NH_ProviderInfo_Oct2024.csv,Date First Approved to Provide Medicare and Medicaid Services,object,0.0,6982
+NH_ProviderInfo_Oct2024.csv,Affiliated Entity Name,object,33.12,600
+NH_ProviderInfo_Oct2024.csv,Affiliated Entity ID,float64,33.12,600
+NH_ProviderInfo_Oct2024.csv,Continuing Care Retirement Community,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,Special Focus Status,object,96.44,2
+NH_ProviderInfo_Oct2024.csv,Abuse Icon,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,Most Recent Health Inspection More Than 2 Years Ago,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,Provider Changed Ownership in Last 12 Months,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,With a Resident and Family Council,object,5.62,3
+NH_ProviderInfo_Oct2024.csv,Automatic Sprinkler Systems in All Required Areas,object,0.0,2
+NH_ProviderInfo_Oct2024.csv,Overall Rating,float64,0.97,5
+NH_ProviderInfo_Oct2024.csv,Overall Rating Footnote,float64,99.03,2
+NH_ProviderInfo_Oct2024.csv,Health Inspection Rating,float64,0.97,5
+NH_ProviderInfo_Oct2024.csv,Health Inspection Rating Footnote,float64,99.03,2
+NH_ProviderInfo_Oct2024.csv,QM Rating,float64,1.74,5
+NH_ProviderInfo_Oct2024.csv,QM Rating Footnote,float64,97.56,4
+NH_ProviderInfo_Oct2024.csv,Long-Stay QM Rating,float64,4.04,5
+NH_ProviderInfo_Oct2024.csv,Long-Stay QM Rating Footnote,float64,95.26,4
+NH_ProviderInfo_Oct2024.csv,Short-Stay QM Rating,float64,18.08,5
+NH_ProviderInfo_Oct2024.csv,Short-Stay QM Rating Footnote,float64,81.92,4
+NH_ProviderInfo_Oct2024.csv,Staffing Rating,float64,1.36,5
+NH_ProviderInfo_Oct2024.csv,Staffing Rating Footnote,float64,93.36,4
+NH_ProviderInfo_Oct2024.csv,Reported Staffing Footnote,float64,97.39,1
+NH_ProviderInfo_Oct2024.csv,Physical Therapist Staffing Footnote,float64,97.39,1
+NH_ProviderInfo_Oct2024.csv,Reported Nurse Aide Staffing Hours per Resident per Day,float64,2.61,13790
+NH_ProviderInfo_Oct2024.csv,Reported LPN Staffing Hours per Resident per Day,float64,2.61,13508
+NH_ProviderInfo_Oct2024.csv,Reported RN Staffing Hours per Resident per Day,float64,2.61,13448
+NH_ProviderInfo_Oct2024.csv,Reported Licensed Staffing Hours per Resident per Day,float64,2.61,13591
+NH_ProviderInfo_Oct2024.csv,Reported Total Nurse Staffing Hours per Resident per Day,float64,2.61,13975
+NH_ProviderInfo_Oct2024.csv,Total number of nurse staff hours per resident per day on the weekend,float64,2.61,13959
+NH_ProviderInfo_Oct2024.csv,Registered Nurse hours per resident per day on the weekend,float64,2.61,13091
+NH_ProviderInfo_Oct2024.csv,Reported Physical Therapist Staffing Hours per Resident Per Day,float64,2.61,8935
+NH_ProviderInfo_Oct2024.csv,Total nursing staff turnover,float64,9.94,807
+NH_ProviderInfo_Oct2024.csv,Total nursing staff turnover footnote,float64,90.06,1
+NH_ProviderInfo_Oct2024.csv,Registered Nurse turnover,float64,16.65,485
+NH_ProviderInfo_Oct2024.csv,Registered Nurse turnover footnote,float64,83.35,1
+NH_ProviderInfo_Oct2024.csv,Number of administrators who have left the nursing home,float64,16.09,8
+NH_ProviderInfo_Oct2024.csv,Administrator turnover footnote,float64,83.91,1
+NH_ProviderInfo_Oct2024.csv,Nursing Case-Mix Index,float64,2.61,12668
+NH_ProviderInfo_Oct2024.csv,Nursing Case-Mix Index Ratio,float64,2.61,12147
+NH_ProviderInfo_Oct2024.csv,Case-Mix Nurse Aide Staffing Hours per Resident per Day,float64,2.61,13345
+NH_ProviderInfo_Oct2024.csv,Case-Mix LPN Staffing Hours per Resident per Day,float64,2.61,11859
+NH_ProviderInfo_Oct2024.csv,Case-Mix RN Staffing Hours per Resident per Day,float64,2.61,11181
+NH_ProviderInfo_Oct2024.csv,Case-Mix Total Nurse Staffing Hours per Resident per Day,float64,2.61,13788
+NH_ProviderInfo_Oct2024.csv,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,float64,2.61,13688
+NH_ProviderInfo_Oct2024.csv,Adjusted Nurse Aide Staffing Hours per Resident per Day,float64,2.79,13895
+NH_ProviderInfo_Oct2024.csv,Adjusted LPN Staffing Hours per Resident per Day,float64,2.79,13464
+NH_ProviderInfo_Oct2024.csv,Adjusted RN Staffing Hours per Resident per Day,float64,2.79,13402
+NH_ProviderInfo_Oct2024.csv,Adjusted Total Nurse Staffing Hours per Resident per Day,float64,2.79,14049
+NH_ProviderInfo_Oct2024.csv,Adjusted Weekend Total Nurse Staffing Hours per Resident per Day,float64,2.79,13972
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Standard Survey Health Date,object,0.0,1089
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Total Number of Health Deficiencies,float64,0.38,72
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Number of Standard Health Deficiencies,float64,0.38,54
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Number of Complaint Health Deficiencies,float64,0.38,53
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Health Deficiency Score,float64,0.38,519
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Number of Health Revisits,float64,0.38,5
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Health Revisit Score,float64,0.38,197
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 1 Total Health Score,float64,0.38,570
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Standard Health Survey Date,object,0.38,1333
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Total Number of Health Deficiencies,float64,0.38,73
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Number of Standard Health Deficiencies,float64,0.38,50
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Number of Complaint Health Deficiencies,float64,0.38,57
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Health Deficiency Score,float64,0.38,522
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Number of Health Revisits,float64,0.38,5
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Health Revisit Score,float64,0.38,196
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 2 Total Health Score,float64,0.38,573
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Standard Health Survey Date,object,0.97,1424
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Total Number of Health Deficiencies,float64,0.97,68
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Number of Standard Health Deficiencies,float64,0.97,47
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Number of Complaint Health Deficiencies,float64,0.97,53
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Health Deficiency Score,float64,0.97,460
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Number of Health Revisits,float64,0.97,4
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Health Revisit Score,float64,0.97,145
+NH_ProviderInfo_Oct2024.csv,Rating Cycle 3 Total Health Score,float64,0.97,491
+NH_ProviderInfo_Oct2024.csv,Total Weighted Health Survey Score,float64,0.38,1819
+NH_ProviderInfo_Oct2024.csv,Number of Facility Reported Incidents,int64,0.0,50
+NH_ProviderInfo_Oct2024.csv,Number of Substantiated Complaints,int64,0.0,113
+NH_ProviderInfo_Oct2024.csv,Number of Citations from Infection Control Inspections,float64,50.62,25
+NH_ProviderInfo_Oct2024.csv,Number of Fines,int64,0.0,52
+NH_ProviderInfo_Oct2024.csv,Total Amount of Fines in Dollars,float64,0.0,6277
+NH_ProviderInfo_Oct2024.csv,Number of Payment Denials,int64,0.0,6
+NH_ProviderInfo_Oct2024.csv,Total Number of Penalties,int64,0.0,53
+NH_ProviderInfo_Oct2024.csv,Location,object,0.0,14803
+NH_ProviderInfo_Oct2024.csv,Latitude,float64,0.0,13915
+NH_ProviderInfo_Oct2024.csv,Longitude,float64,0.0,10646
+NH_ProviderInfo_Oct2024.csv,Geocoding Footnote,float64,94.63,1
+NH_ProviderInfo_Oct2024.csv,Processing Date,object,0.0,1
+NH_QualityMsr_Claims_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_QualityMsr_Claims_Oct2024.csv,Provider Name,object,0.0,14622
+NH_QualityMsr_Claims_Oct2024.csv,Provider Address,object,0.0,14786
+NH_QualityMsr_Claims_Oct2024.csv,City/Town,object,0.0,5140
+NH_QualityMsr_Claims_Oct2024.csv,State,object,0.0,53
+NH_QualityMsr_Claims_Oct2024.csv,ZIP Code,int64,0.0,8971
+NH_QualityMsr_Claims_Oct2024.csv,Measure Code,int64,0.0,4
+NH_QualityMsr_Claims_Oct2024.csv,Measure Description,object,0.0,4
+NH_QualityMsr_Claims_Oct2024.csv,Resident type,object,0.0,2
+NH_QualityMsr_Claims_Oct2024.csv,Adjusted Score,float64,20.46,46752
+NH_QualityMsr_Claims_Oct2024.csv,Observed Score,float64,20.46,24709
+NH_QualityMsr_Claims_Oct2024.csv,Expected Score,float64,20.46,46847
+NH_QualityMsr_Claims_Oct2024.csv,Footnote for Score,float64,79.54,2
+NH_QualityMsr_Claims_Oct2024.csv,Used in Quality Measure Five Star Rating,object,0.0,1
+NH_QualityMsr_Claims_Oct2024.csv,Measure Period,object,0.0,1
+NH_QualityMsr_Claims_Oct2024.csv,Location,object,0.0,14803
+NH_QualityMsr_Claims_Oct2024.csv,Processing Date,object,0.0,1
+NH_QualityMsr_MDS_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_QualityMsr_MDS_Oct2024.csv,Provider Name,object,0.0,14622
+NH_QualityMsr_MDS_Oct2024.csv,Provider Address,object,0.0,14786
+NH_QualityMsr_MDS_Oct2024.csv,City/Town,object,0.0,5140
+NH_QualityMsr_MDS_Oct2024.csv,State,object,0.0,53
+NH_QualityMsr_MDS_Oct2024.csv,ZIP Code,int64,0.0,8971
+NH_QualityMsr_MDS_Oct2024.csv,Measure Code,int64,0.0,18
+NH_QualityMsr_MDS_Oct2024.csv,Measure Description,object,0.0,18
+NH_QualityMsr_MDS_Oct2024.csv,Resident type,object,0.0,2
+NH_QualityMsr_MDS_Oct2024.csv,Q1 Measure Score,float64,14.56,39088
+NH_QualityMsr_MDS_Oct2024.csv,Footnote for Q1 Measure Score,float64,85.44,3
+NH_QualityMsr_MDS_Oct2024.csv,Q2 Measure Score,float64,14.4,37129
+NH_QualityMsr_MDS_Oct2024.csv,Footnote for Q2 Measure Score,float64,85.6,3
+NH_QualityMsr_MDS_Oct2024.csv,Q3 Measure Score,float64,13.96,37119
+NH_QualityMsr_MDS_Oct2024.csv,Footnote for Q3 Measure Score,float64,86.04,3
+NH_QualityMsr_MDS_Oct2024.csv,Q4 Measure Score,float64,13.78,36842
+NH_QualityMsr_MDS_Oct2024.csv,Footnote for Q4 Measure Score,float64,86.22,3
+NH_QualityMsr_MDS_Oct2024.csv,Four Quarter Average Score,float64,4.03,86799
+NH_QualityMsr_MDS_Oct2024.csv,Footnote for Four Quarter Average Score,float64,95.97,3
+NH_QualityMsr_MDS_Oct2024.csv,Used in Quality Measure Five Star Rating,object,0.0,2
+NH_QualityMsr_MDS_Oct2024.csv,Measure Period,object,0.0,2
+NH_QualityMsr_MDS_Oct2024.csv,Location,object,0.0,14803
+NH_QualityMsr_MDS_Oct2024.csv,Processing Date,object,0.0,1
+NH_StateUSAverages_Oct2024.csv,State or Nation,object,0.0,54
+NH_StateUSAverages_Oct2024.csv,Cycle 1 Total Number of Health Deficiencies,float64,0.0,41
+NH_StateUSAverages_Oct2024.csv,Cycle 1 Total Number of Fire Safety Deficiencies,float64,0.0,37
+NH_StateUSAverages_Oct2024.csv,Cycle 2 Total Number of Health Deficiencies,float64,0.0,49
+NH_StateUSAverages_Oct2024.csv,Cycle 2 Total Number of Fire Safety Deficiencies,float64,0.0,38
+NH_StateUSAverages_Oct2024.csv,Cycle 3 Total Number of Health Deficiencies,float64,0.0,45
+NH_StateUSAverages_Oct2024.csv,Cycle 3 Total Number of Fire Safety Deficiencies,float64,1.85,43
+NH_StateUSAverages_Oct2024.csv,Average Number of Residents per Day,float64,0.0,53
+NH_StateUSAverages_Oct2024.csv,Reported Nurse Aide Staffing Hours per Resident per Day,float64,1.85,42
+NH_StateUSAverages_Oct2024.csv,Reported LPN Staffing Hours per Resident per Day,float64,1.85,38
+NH_StateUSAverages_Oct2024.csv,Reported RN Staffing Hours per Resident per Day,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Reported Licensed Staffing Hours per Resident per Day,float64,1.85,39
+NH_StateUSAverages_Oct2024.csv,Reported Total Nurse Staffing Hours per Resident per Day,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Total number of nurse staff hours per resident per day on the weekend,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Registered Nurse hours per resident per day on the weekend,float64,1.85,38
+NH_StateUSAverages_Oct2024.csv,Reported Physical Therapist Staffing Hours per Resident Per Day,float64,1.85,13
+NH_StateUSAverages_Oct2024.csv,Total nursing staff turnover,float64,1.85,48
+NH_StateUSAverages_Oct2024.csv,Registered Nurse turnover,float64,1.85,46
+NH_StateUSAverages_Oct2024.csv,Number of administrators who have left the nursing home,float64,1.85,10
+NH_StateUSAverages_Oct2024.csv,Nursing Case-Mix Index,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Case-Mix RN Staffing Hours per Resident per Day,float64,1.85,52
+NH_StateUSAverages_Oct2024.csv,Case-Mix Total Nurse Staffing Hours per Resident per Day,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Case-Mix Weekend Total Nurse Staffing Hours per Resident per Day,float64,1.85,53
+NH_StateUSAverages_Oct2024.csv,Number of Fines,float64,0.0,23
+NH_StateUSAverages_Oct2024.csv,Fine Amount in Dollars,int64,0.0,54
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents whose need for help with daily activities has increased,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents who lose too much weight,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of low risk long stay residents who lose control of their bowels or bladder,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents with a catheter inserted and left in their bladder,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents with a urinary tract infection,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents who have depressive symptoms,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents who were physically restrained,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents experiencing one or more falls with major injury,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents assessed and appropriately given the pneumococcal vaccine,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents who received an antipsychotic medication,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents assessed and appropriately given the pneumococcal vaccine,float64,0.0,54
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents who newly received an antipsychotic medication,float64,0.0,54
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents whose ability to move independently worsened,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents who received an antianxiety or hypnotic medication,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of high risk long stay residents with pressure ulcers,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of long stay residents assessed and appropriately given the seasonal influenza vaccine,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents who made improvements in function,float64,0.0,54
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents who were assessed and appropriately given the seasonal influenza vaccine,float64,0.0,54
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents who were rehospitalized after a nursing home admission,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Percentage of short stay residents who had an outpatient emergency department visit,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Number of hospitalizations per 1000 long-stay resident days,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Number of outpatient emergency department visits per 1000 long-stay resident days,float64,3.7,52
+NH_StateUSAverages_Oct2024.csv,Processing Date,object,0.0,1
+NH_SurveyDates_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_SurveyDates_Oct2024.csv,Survey Date,object,0.0,2357
+NH_SurveyDates_Oct2024.csv,Type of Survey,object,0.0,5
+NH_SurveyDates_Oct2024.csv,Survey Cycle,int64,0.0,3
+NH_SurveyDates_Oct2024.csv,Processing Date,object,0.0,1
+NH_SurveySummary_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+NH_SurveySummary_Oct2024.csv,Provider Name,object,0.0,14622
+NH_SurveySummary_Oct2024.csv,Provider Address,object,0.0,14786
+NH_SurveySummary_Oct2024.csv,City/Town,object,0.0,5140
+NH_SurveySummary_Oct2024.csv,State,object,0.0,53
+NH_SurveySummary_Oct2024.csv,ZIP Code,int64,0.0,8971
+NH_SurveySummary_Oct2024.csv,Inspection Cycle,int64,0.0,3
+NH_SurveySummary_Oct2024.csv,Health Survey Date,object,0.0,2076
+NH_SurveySummary_Oct2024.csv,Fire Safety Survey Date,object,0.07,2095
+NH_SurveySummary_Oct2024.csv,Total Number of Health Deficiencies,int64,0.0,58
+NH_SurveySummary_Oct2024.csv,Total Number of Fire Safety Deficiencies,float64,0.07,41
+NH_SurveySummary_Oct2024.csv,Count of Freedom from Abuse and Neglect and Exploitation Deficiencies,int64,0.0,8
+NH_SurveySummary_Oct2024.csv,Count of Quality of Life and Care Deficiencies,int64,0.0,19
+NH_SurveySummary_Oct2024.csv,Count of Resident Assessment and Care Planning Deficiencies,int64,0.0,12
+NH_SurveySummary_Oct2024.csv,Count of Nursing and Physician Services Deficiencies,int64,0.0,9
+NH_SurveySummary_Oct2024.csv,Count of Resident Rights Deficiencies,int64,0.0,16
+NH_SurveySummary_Oct2024.csv,Count of Nutrition and Dietary Deficiencies,int64,0.0,11
+NH_SurveySummary_Oct2024.csv,Count of Pharmacy Service Deficiencies,int64,0.0,8
+NH_SurveySummary_Oct2024.csv,Count of Environmental Deficiencies,int64,0.0,8
+NH_SurveySummary_Oct2024.csv,Count of Administration Deficiencies,int64,0.0,12
+NH_SurveySummary_Oct2024.csv,Count of Infection Control Deficiencies,int64,0.0,9
+NH_SurveySummary_Oct2024.csv,Count of Emergency Preparedness Deficiencies,float64,0.07,26
+NH_SurveySummary_Oct2024.csv,Count of Automatic Sprinkler Systems Deficiencies,float64,0.07,3
+NH_SurveySummary_Oct2024.csv,Count of Construction Deficiencies,float64,0.07,5
+NH_SurveySummary_Oct2024.csv,Count of Services Deficiencies,float64,0.07,5
+NH_SurveySummary_Oct2024.csv,Count of Corridor Walls and Doors Deficiencies,float64,0.07,3
+NH_SurveySummary_Oct2024.csv,Count of Egress Deficiencies,float64,0.07,11
+NH_SurveySummary_Oct2024.csv,Count of Electrical Deficiencies,float64,0.07,3
+NH_SurveySummary_Oct2024.csv,Count of Emergency Plans and Fire Drills Deficiencies,float64,0.07,1
+NH_SurveySummary_Oct2024.csv,Count of Fire Alarm Systems Deficiencies,float64,0.07,2
+NH_SurveySummary_Oct2024.csv,Count of Smoke Deficiencies,float64,0.07,14
+NH_SurveySummary_Oct2024.csv,Count of Interior Deficiencies,float64,0.07,2
+NH_SurveySummary_Oct2024.csv,Count of Gas and Vacuum and Electrical Systems Deficiencies,float64,0.07,9
+NH_SurveySummary_Oct2024.csv,Count of Hazardous Area Deficiencies,float64,0.07,2
+NH_SurveySummary_Oct2024.csv,Count of Illumination and Emergency Power Deficiencies,float64,0.07,2
+NH_SurveySummary_Oct2024.csv,Count of Laboratories Deficiencies,float64,0.07,1
+NH_SurveySummary_Oct2024.csv,Count of Medical Gases and Anaesthetizing Areas Deficiencies,float64,0.07,2
+NH_SurveySummary_Oct2024.csv,Count of Smoking Regulations Deficiencies,float64,0.07,1
+NH_SurveySummary_Oct2024.csv,Count of Miscellaneous Deficiencies,float64,0.07,8
+NH_SurveySummary_Oct2024.csv,Location,object,0.0,14803
+NH_SurveySummary_Oct2024.csv,Processing Date,object,0.0,1
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,PROVNUM,object,0.0,14564
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,PROVNAME,object,0.0,14378
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,CITY,object,0.0,5086
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,STATE,object,0.0,52
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,COUNTY_NAME,object,0.0,1672
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,COUNTY_FIPS,object,0.0,287
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,CY_Qtr,object,0.0,1
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,WorkDate,int64,0.0,91
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,MDScensus,int64,0.0,631
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNDON,float64,0.0,2377
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNDON_emp,float64,0.0,2328
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNDON_ctr,float64,0.0,572
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNadmin,float64,0.0,9817
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNadmin_emp,float64,0.0,9672
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RNadmin_ctr,float64,0.0,1851
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RN,float64,0.0,22532
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RN_emp,float64,0.0,20344
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_RN_ctr,float64,0.0,8785
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPNadmin,float64,0.0,7787
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPNadmin_emp,float64,0.0,7697
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPNadmin_ctr,float64,0.0,1250
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPN,float64,0.0,29665
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPN_emp,float64,0.0,27472
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_LPN_ctr,float64,0.0,11704
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_CNA,float64,0.0,59634
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_CNA_emp,float64,0.0,55798
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_CNA_ctr,float64,0.0,20443
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_NAtrn,float64,0.0,10970
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_NAtrn_emp,float64,0.0,10919
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_NAtrn_ctr,float64,0.0,985
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_MedAide,float64,0.0,12915
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_MedAide_emp,float64,0.0,12733
+PBJ_Daily_Nurse_Staffing_Q2_2024.csv,Hrs_MedAide_ctr,float64,0.0,2912
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,CMS Certification Number (CCN),object,0.0,1
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,Measure Code,object,0.0,24
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,Score,float64,0.0,23
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,Footnote,object,0.0,1
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,Start Date,object,0.0,4
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,End Date,object,0.0,3
+Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2024.csv,Measure Date Range,object,0.0,1
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,CMS Certification Number (CCN),object,0.0,14814
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Provider Name,object,0.0,14622
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Address Line 1,object,0.0,14786
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,City/Town,object,0.0,5140
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,State,object,0.0,53
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,ZIP Code,int64,0.0,8971
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,County/Parish,object,0.0,1687
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Telephone Number,object,0.0,14754
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,CMS Region,int64,0.0,10
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Measure Code,object,0.0,48
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Score,object,0.0,9968
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Footnote,object,0.0,8
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Start Date,object,0.0,4
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,End Date,object,0.0,3
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,Measure Date Range,object,0.0,1
+Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Oct2024.csv,LOCATION1,object,0.0,14803
+Swing_Bed_SNF_data_Oct2024.csv,CMS Certification Number (CCN),object,0.0,793
+Swing_Bed_SNF_data_Oct2024.csv,Provider Name,object,0.0,783
+Swing_Bed_SNF_data_Oct2024.csv,Address Line 1,object,0.0,791
+Swing_Bed_SNF_data_Oct2024.csv,Address Line 2,object,0.0,71
+Swing_Bed_SNF_data_Oct2024.csv,City/Town,object,0.0,698
+Swing_Bed_SNF_data_Oct2024.csv,State,object,0.0,47
+Swing_Bed_SNF_data_Oct2024.csv,ZIP Code,int64,0.0,785
+Swing_Bed_SNF_data_Oct2024.csv,County/Parish,object,0.0,552
+Swing_Bed_SNF_data_Oct2024.csv,Telephone Number,object,0.0,792
+Swing_Bed_SNF_data_Oct2024.csv,CMS Region,int64,0.0,10
+Swing_Bed_SNF_data_Oct2024.csv,Measure Code,object,0.0,48
+Swing_Bed_SNF_data_Oct2024.csv,Score,object,0.0,1407
+Swing_Bed_SNF_data_Oct2024.csv,Footnote,object,0.0,4
+Swing_Bed_SNF_data_Oct2024.csv,Start Date,object,0.0,4
+Swing_Bed_SNF_data_Oct2024.csv,End Date,object,0.0,3
+Swing_Bed_SNF_data_Oct2024.csv,MeasureDateRange,object,0.0,1

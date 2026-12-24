@@ -1,0 +1,15 @@
+check,value
+facilities,14564
+first_date,2024-04-01
+last_date,2024-06-30
+bad_dates,0
+duplicate_provnum_workdate,0
+min_days_per_facility,91
+max_days_per_facility,91
+zero_census_rows,320
+negative_hour_values,0
+rn_total_mismatch_rows,0
+median_hprd,3.25
+low_hprd_outliers,11319
+high_hprd_outliers,47526
+facilities_not_in_provider_info,17
