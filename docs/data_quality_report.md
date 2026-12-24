@@ -26,7 +26,8 @@ CMS total nurse staffing includes RN director of nursing, RN with administrative
 Source: [CMS PBJ methodology](https://data.cms.gov/resources/payroll-based-journal-methodology-0)
 
 - `Hrs_RN` is only the RN job code. It excludes the director of nursing and RN administrators ([CMS PBJ technical specifications](https://data.cms.gov/sites/default/files/2023-06/PBJ_PUF_Documentation_July_2023.pdf)). The project brief describes it as all Registered Nurses.
-- The first profiling run summed only `Hrs_RN`, `Hrs_LPN` and `Hrs_CNA`. Its median (3.25) and outlier counts (11,319 low, 47,526 high facility-days) are **provisional** and must be rerun.
+- Using all eight categories, median daily hours per resident day is **3.69** across facility-days with residents (1,325,004).
+- IQR outliers: 9,048 low (0.7%) and 53,968 high (4.1%) facility-days.
 - Outliers will be flagged, not deleted. A statistical outlier is not necessarily an error.
 
 ## 4. Supporting files
@@ -35,7 +36,11 @@ Source: [CMS PBJ methodology](https://data.cms.gov/resources/payroll-based-journ
 |---|---|---|
 | No fully duplicated rows | None | Still check business keys |
 | Footnote columns are mostly or entirely empty | They explain suppressed values, so blanks are normal | Keep only where needed |
-| Score and percentage columns load as text (QRP, Swing Bed, COVID vaccination, VBP) | Likely text placeholders, so 0% missing may overstate completeness. To be confirmed | Convert placeholders to null, then cast |
+| QRP provider `Score`: 95,258 of 711,072 are placeholders (13.4%) | 0% missing overstates completeness | Convert to null, then cast |
+| Swing Bed `Score`: 34,355 of 38,064 are placeholders (90.3%) | Too sparse for metrics | Keep in Bronze and Silver only |
+| COVID vaccination percentages: 1,041 residents (7.0%) and 962 staff (6.5%) placeholders | Hidden missing values | Convert to null |
+| VBP baseline readmission and improvement score: 517 placeholders each (4.8%) | Hidden missing values | Convert to null |
+| Footnote, date range and address line 2 placeholders | Blank by design | Convert to null |
 | Claims quality scores 20.46% missing | Not every facility has a readmission measure | Report coverage with each result |
 | Staff turnover 9.94% missing, RN turnover 16.65% | Partial coverage | Keep null, do not fill |
 | Penalty fine and payment denial fields partly empty | Depends on penalty type | Keep null |
