@@ -9,7 +9,7 @@ max_days_per_facility,91
 zero_census_rows,320
 negative_hour_values,0
 rn_total_mismatch_rows,0
-median_hprd,3.25
-low_hprd_outliers,11319
-high_hprd_outliers,47526
+median_hprd,3.69
+low_hprd_outliers,9048
+high_hprd_outliers,53968
 facilities_not_in_provider_info,17

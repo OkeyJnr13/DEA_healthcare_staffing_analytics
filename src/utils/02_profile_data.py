@@ -58,7 +58,8 @@ if not top.empty:
 # Checks on the staffing file
 m = read(RAW / MASTER)
 dates = pd.to_datetime(m.WorkDate.astype(str), format="%Y%m%d", errors="coerce")
-hours = m[["Hrs_RN", "Hrs_LPN", "Hrs_CNA"]].sum(axis=1)
+hours = m[["Hrs_RNDON", "Hrs_RNadmin", "Hrs_RN", "Hrs_LPNadmin",
+           "Hrs_LPN", "Hrs_CNA", "Hrs_NAtrn", "Hrs_MedAide"]].sum(axis=1)
 hprd = (hours / m.MDScensus.where(m.MDScensus > 0)).dropna()
 q1, q3 = hprd.quantile([0.25, 0.75])
 low, high = q1 - 1.5 * (q3 - q1), q3 + 1.5 * (q3 - q1)
@@ -98,3 +99,14 @@ plt.savefig(OUT / "hprd_histogram.png", dpi=150)
 
 print("\n", files.to_string(index=False), sep="")
 print("\n", result.to_string(), sep="")
+
+PLACEHOLDERS = ["Not Available", "-", "--", "---", "N/A", " "]
+found = []
+for path in sorted(RAW.glob("*.csv")):
+    df = read(path)
+    for col in df.select_dtypes("object"):
+        count = int(df[col].isin(PLACEHOLDERS).sum())
+        if count:
+            found.append({"file": path.name, "column": col, "count": count})
+pd.DataFrame(found).to_csv(OUT / "placeholders.csv", index=False)
+print(pd.DataFrame(found).to_string(index=False))
