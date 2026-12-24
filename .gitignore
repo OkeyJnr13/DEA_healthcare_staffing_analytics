@@ -3,3 +3,4 @@ data/
 *credentials*.json
 __pycache__/
 .ipynb_checkpoints/
+.venv/
